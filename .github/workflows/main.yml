@@ -1,0 +1,10 @@
+links:
+  - title: Link 1
+    icon: icon1.svg
+    url: https://example.com/link1
+  - title: Link 2
+    icon: icon2.svg
+    url: https://example.com/link2
+  - title: Link 3
+    icon: icon3.svg
+    url: https://example.com/link3
